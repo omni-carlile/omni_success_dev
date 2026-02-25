@@ -1,0 +1,15 @@
+# Reference this view as main__ai_productivity_targets
+schema: main
+table_name: ai_productivity_targets
+
+dimensions:
+  productivity_score: {}
+  burnout_risk_level: {}
+
+  employee_id:
+    sql: '"Employee_ID"'
+    format: ID
+
+measures:
+  count:
+    aggregate_type: count

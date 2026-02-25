@@ -1,0 +1,33 @@
+# Reference this view as main__ecommerce_data
+schema: main
+table_name: ecommerce_data
+
+dimensions:
+  invoice_no:
+    sql: '"InvoiceNo"'
+
+  stock_code:
+    sql: '"StockCode"'
+
+  description:
+    sql: '"Description"'
+
+  quantity:
+    sql: '"Quantity"'
+
+  invoice_date:
+    sql: '"InvoiceDate"'
+
+  unit_price:
+    sql: '"UnitPrice"'
+
+  customer_id:
+    sql: '"CustomerID"'
+    format: ID
+
+  country:
+    sql: '"Country"'
+
+measures:
+  count:
+    aggregate_type: count

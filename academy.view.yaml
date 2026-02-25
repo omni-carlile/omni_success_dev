@@ -1,0 +1,12 @@
+# Reference this view as main__academy
+schema: main
+table_name: academy
+
+dimensions:
+  film: {}
+  award_type: {}
+  status: {}
+
+measures:
+  count:
+    aggregate_type: count

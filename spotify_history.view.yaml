@@ -1,0 +1,20 @@
+# Reference this view as main__spotify_history
+schema: main
+table_name: spotify_history
+
+dimensions:
+  spotify_track_uri: {}
+  ts: {}
+  platform: {}
+  ms_played: {}
+  track_name: {}
+  artist_name: {}
+  album_name: {}
+  reason_start: {}
+  reason_end: {}
+  shuffle: {}
+  skipped: {}
+
+measures:
+  count:
+    aggregate_type: count

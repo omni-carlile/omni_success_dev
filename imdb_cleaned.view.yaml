@@ -1,0 +1,12 @@
+# Reference this view as main__imdb_cleaned
+schema: main
+table_name: imdb_cleaned
+
+dimensions:
+  review: {}
+  cleaned_review: {}
+  sentiment: {}
+
+measures:
+  count:
+    aggregate_type: count

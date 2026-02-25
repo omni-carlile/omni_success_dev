@@ -1,0 +1,24 @@
+# Reference this view as main__pixar_films
+schema: main
+table_name: pixar_films
+
+dimensions:
+  number: {}
+  release_date: {}
+  run_time: {}
+  plot: {}
+
+  film:
+    sql: film
+    ai_context: "These are Pixar films "
+
+  film_rating:
+    sql: film_rating
+    description: The rating that indicates the film's suitability for different age
+      groups or audiences
+    all_values: [ PG, G ]
+    ai_context: "This is the rating of the movie "
+
+measures:
+  count:
+    aggregate_type: count

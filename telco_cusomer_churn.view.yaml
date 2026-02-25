@@ -1,0 +1,69 @@
+# Reference this view as main__telco_cusomer_churn
+schema: main
+table_name: telco_cusomer_churn
+
+dimensions:
+  gender: {}
+  tenure: {}
+
+  customer_id:
+    sql: '"customerID"'
+    format: ID
+
+  senior_citizen:
+    sql: '"SeniorCitizen"'
+
+  partner:
+    sql: '"Partner"'
+
+  dependents:
+    sql: '"Dependents"'
+
+  phone_service:
+    sql: '"PhoneService"'
+
+  multiple_lines:
+    sql: '"MultipleLines"'
+
+  internet_service:
+    sql: '"InternetService"'
+
+  online_security:
+    sql: '"OnlineSecurity"'
+
+  online_backup:
+    sql: '"OnlineBackup"'
+
+  device_protection:
+    sql: '"DeviceProtection"'
+
+  tech_support:
+    sql: '"TechSupport"'
+
+  streaming_tv:
+    sql: '"StreamingTV"'
+
+  streaming_movies:
+    sql: '"StreamingMovies"'
+
+  contract:
+    sql: '"Contract"'
+
+  paperless_billing:
+    sql: '"PaperlessBilling"'
+
+  payment_method:
+    sql: '"PaymentMethod"'
+
+  monthly_charges:
+    sql: '"MonthlyCharges"'
+
+  total_charges:
+    sql: '"TotalCharges"'
+
+  churn:
+    sql: '"Churn"'
+
+measures:
+  count:
+    aggregate_type: count

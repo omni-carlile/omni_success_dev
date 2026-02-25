@@ -1,0 +1,14 @@
+# Reference this view as main__box_office
+schema: main
+table_name: box_office
+
+dimensions:
+  film: {}
+  budget: {}
+  box_office_us_canada: {}
+  box_office_other: {}
+  box_office_worldwide: {}
+
+measures:
+  count:
+    aggregate_type: count

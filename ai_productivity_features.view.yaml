@@ -1,0 +1,27 @@
+# Reference this view as main__ai_productivity_features
+schema: main
+table_name: ai_productivity_features
+
+dimensions:
+  job_role: {}
+  experience_years: {}
+  ai_tool_usage_hours_per_week: {}
+  tasks_automated_percent: {}
+  manual_work_hours_per_week: {}
+  learning_time_hours_per_week: {}
+  deadline_pressure_level: {}
+  meeting_hours_per_week: {}
+  collaboration_hours_per_week: {}
+  error_rate_percent: {}
+  task_complexity_score: {}
+  focus_hours_per_day: {}
+  work_life_balance_score: {}
+  burnout_risk_score: {}
+
+  employee_id:
+    sql: '"Employee_ID"'
+    format: ID
+
+measures:
+  count:
+    aggregate_type: count

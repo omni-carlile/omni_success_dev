@@ -1,0 +1,41 @@
+# Reference this view as main__twitchdataupdate
+schema: main
+table_name: twitchdataupdate
+
+dimensions:
+  channel:
+    sql: '"Channel"'
+
+  watch_time_minutes_:
+    sql: '"Watch time(Minutes)"'
+
+  stream_time_minutes_:
+    sql: '"Stream time(minutes)"'
+
+  peak_viewers:
+    sql: '"Peak viewers"'
+
+  average_viewers:
+    sql: '"Average viewers"'
+
+  followers:
+    sql: '"Followers"'
+
+  followers_gained:
+    sql: '"Followers gained"'
+
+  views_gained:
+    sql: '"Views gained"'
+
+  partnered:
+    sql: '"Partnered"'
+
+  mature:
+    sql: '"Mature"'
+
+  language:
+    sql: '"Language"'
+
+measures:
+  count:
+    aggregate_type: count

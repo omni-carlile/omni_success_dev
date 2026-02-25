@@ -1,0 +1,12 @@
+# Reference this view as main__pixar_people
+schema: main
+table_name: pixar_people
+
+dimensions:
+  film: {}
+  role_type: {}
+  name: {}
+
+measures:
+  count:
+    aggregate_type: count

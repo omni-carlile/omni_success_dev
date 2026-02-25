@@ -1,0 +1,50 @@
+# Reference this view as main__imdbtopratedmoviesuserrated
+schema: main
+table_name: imdbtopratedmoviesuserrated
+
+dimensions:
+  rank:
+    sql: '"Rank"'
+
+  title:
+    sql: '"Title"'
+
+  imdb_rating:
+    sql: '"IMDb Rating"'
+
+  votes:
+    sql: '"Votes"'
+
+  poster_url:
+    sql: '"Poster URL"'
+
+  video_url:
+    sql: '"Video URL"'
+
+  meta_score:
+    sql: '"Meta Score"'
+
+  tags:
+    sql: '"Tags"'
+
+  director:
+    sql: '"Director"'
+
+  description:
+    sql: '"Description"'
+
+  writers:
+    sql: '"Writers"'
+
+  stars:
+    sql: '"Stars"'
+
+  summary:
+    sql: '"Summary"'
+
+  worldwide_gross:
+    sql: '"Worldwide Gross"'
+
+measures:
+  count:
+    aggregate_type: count
